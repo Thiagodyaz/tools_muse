@@ -1,7 +1,7 @@
 # Guia de estilo profissional — Finn / Thiago
 
-Versão 0.1 — 2026-12-08
-Aprendendo com as referências do Behance que o Thiago mandou. Não copiar texto, marca ou imagem delas — aprender o padrão e aplicar com conteúdo próprio.
+Versão 0.2 — 2026-12-08
+Atualizado depois do trabalho visível no navegador do Thiago, estudando as 3 referências do Behance e refazendo o carrossel de marketing no Canva. Não copiar texto, marca ou imagem delas — aprender o padrão e aplicar com conteúdo próprio.
 
 ## Referências
 
@@ -11,6 +11,39 @@ Aprendendo com as referências do Behance que o Thiago mandou. Não copiar texto
    https://www.behance.net/gallery/258577763/Social-Media-Design-for-Digital-Marketing-Agency
 3. Social Media Campaign 2026 ALJAZIRAH — Behance
    https://www.behance.net/gallery/257295245/Social-Media-Campaign-2026-ALJAZIRAH
+
+## O que cada referência ensina
+
+### 1. Brownie Proteico (Bready)
+- Paleta quente e limitada: creme, marrom escuro, laranja e verde.
+- Título gigante em caixa alta, fonte condensada.
+- Produto em destaque, selos e preços em pílula.
+- Margens generosas, muito respiro.
+
+### 2. Agência de marketing digital
+- Fundo preto / cinza-claro com verde-limão elétrico de acento.
+- Palavra-chave gigante ao fundo.
+- Objeto 3D brilhante como herói.
+- Palavra em script como destaque e CTA em pílula verde-limão.
+- Uma palavra-chave por slide destacada em cor.
+
+### 3. ALJAZIRAH 2026
+- Azul-marinho escuro com verde / azul de acento.
+- Foto cinematográfica em metade do slide.
+- Rótulo pequeno em caixa alta na cor de acento.
+- Título enorme, texto curto à esquerda e muito respiro.
+
+## Síntese aplicada ao carrossel de marketing
+
+Paleta limitada e consistente: fundo creme, títulos em roxo-escuro #300a37, cor de acento verde-água #00a69c, e coral para o CTA.
+
+- Um título enorme por slide, com uma palavra-chave em verde-água.
+- Rótulo pequeno em caixa alta e negrito no topo de cada slide: "CARROSSEL • 5 PASSOS", "PASSO 01", "PASSO 02", "PASSO 03", "PASSO 04".
+- Texto de apoio maior, em no máximo 2 linhas.
+- Ilustração grande como herói na metade inferior.
+- Não alterar o texto original — só hierarquia, cor, tamanho e rótulos novos.
+
+Carrossel aplicado: https://canva.link/k4r2ed8ltdswm5f — "Carrossel de marketing para Instagram", 5 slides 1080x1080, em português, salvo no Canva em 2026-12-08.
 
 ## O que faz um design parecer profissional
 
